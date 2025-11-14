@@ -1,0 +1,69 @@
+<html>
+  <head>
+    <style>       
+      body {
+        background-image: url("borboleta/c.png"); /* fundo borboleta */
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        background-color: pink;
+        position: relative;
+
+      }
+
+
+body::before {
+content:"";
+position:absolute;
+top:0;
+left:0;
+height:100%;
+width:100%;
+background: linear-gradient(
+  rgba(0,0,0, 0.7),
+  rgba(0,0,0, 0.3)
+);
+z-index:-1;
+}
+
+      img {
+        display: block;
+        margin: 20px auto; /* centraliza a imagem */
+        width: 300px; /* ajusta tamanho */
+        border-radius: 10px;
+      }
+
+      h1 {
+        color: rgba(255, 0, 132, 0.8);
+        font-family: Arial, sans-serif;
+        text-align: center; 
+      }
+
+      p {
+        color: rgba(255, 0, 132, 0.8);
+        font-family: Arial, sans-serif;
+        text-align: center;
+        font-size: 25px;
+      }
+      .titulo {
+        color: rgba(255, 255, 255, 0.8);
+        font-family: Arial, sans-serif;
+        text-align: center;
+        font-size: 11px;
+      }
+	
+	audio {
+	display: block;
+	margin: 20px auto;
+}
+
+    </style>
+  </head>
+  <body>
+    <h1>O homem mais bonito do mundo é o Arthur</h1>
+    <p>Além de tudo ele é viado</p>
+    <p class="titulo">O maior comedor de xerecas de girau do ponciano</p>
+    <img src="borboleta/c.png" alt="foto do Arthur">
+    <audio src="audio/tradicaoserrana-robocop-gay.mp3" controls loop></audio>
+  </body>
+</html>
